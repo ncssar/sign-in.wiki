@@ -7,8 +7,8 @@ Initial ideas:
 
 Here are the elements of the sign-in project thru early 2017:
 - master hours spreadsheet
- - done in Excel because there is a fair amount of code behind it, which Google Docs cannot handle
- - this makes it harder to share - we got a Microsoft Office 365 E2 (free nonprofit) account to share the doc but have not used it much
+  - done in Excel because there is a fair amount of code behind it, which Google Docs cannot handle
+  - this makes it harder to share - we got a Microsoft Office 365 E2 (free nonprofit) account to share the doc but have not used it much
  - ability to import sign-in spreadsheets from individual events
 - event sign-in spreadsheet
  - also in Excel
