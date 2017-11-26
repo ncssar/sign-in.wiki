@@ -9,18 +9,18 @@ Here are the elements of the sign-in project thru early 2017:
 - master hours spreadsheet
   - done in Excel because there is a fair amount of code behind it, which Google Docs cannot handle
   - this makes it harder to share - we got a Microsoft Office 365 E2 (free nonprofit) account to share the doc but have not used it much
- - ability to import sign-in spreadsheets from individual events
+  - ability to import sign-in spreadsheets from individual events
 - event sign-in spreadsheet
- - also in Excel
- - made to work in the offline Excel app
- - uses 'iterative calculation'
- - contains the latest roster as a sheet of the spreadsheet, to allow SAR# lookup during sign-in
- - all testing was done with a proctor who asks SAR# from each entering and exiting attendee, enters it in a smartphone running the Excel app, and verifies the name; attendees without a SAR# are asked to sign in/out on paper - this was quick and effective
- - user interface
---- enter SAR# when someone signs in: their name pops up as confirmation, and they are then signed-in with a timestamp
---- enter SAR# again to sign them out - sign-out timestamp also determines total hours that volunteer spent at the event
---- can also enter a name, for attendees without SAR#s
---- did some trials with small barcode scanning (see the XSCANPET app) but did not get far - just typing a SAR# was quick enough at this stage of development
+  - also in Excel
+  - made to work in the offline Excel app
+  - uses 'iterative calculation'
+  - contains the latest roster as a sheet of the spreadsheet, to allow SAR# lookup during sign-in
+  - all testing was done with a proctor who asks SAR# from each entering and exiting attendee, enters it in a smartphone running the Excel app, and verifies the name; attendees without a SAR# are asked to sign in/out on paper - this was quick and effective
+  - user interface
+    - enter SAR# when someone signs in: their name pops up as confirmation, and they are then signed-in with a timestamp
+    - enter SAR# again to sign them out - sign-out timestamp also determines total hours that volunteer spent at the event
+    - can also enter a name, for attendees without SAR#s
+    - did some trials with small barcode scanning (see the XSCANPET app) but did not get far - just typing a SAR# was quick enough at this stage of development
 
 Deficiencies in the early 2017 version (roughly in order of priority):
 1 need a better way to incorporate and sync frequent roster changes (both for hours database and for sign-in tool)
