@@ -13,6 +13,7 @@ This project was initially seen as a way to help SAR leadership keep track of vo
 - event sign-in spreadsheet
   - also in Excel
   - made to work in the offline Excel app
+
 _**    WARNING: offline editing is essential if we are to use this at searches or trainings; it's not clear if the Excel app will always allow offline editing, so, it is probably not the best long-term solution!**_
   - uses 'iterative calculation'
   - contains the latest roster as a sheet of the spreadsheet, to allow SAR# lookup during sign-in
