@@ -20,7 +20,7 @@ after tapping 'YES':
 
 ![](https://github.com/ncssar/sign-in/blob/master/ui_04%20(Custom).png)
 
-the 'Thank You' screen stays up for a couple of seconds, then returns to the opening screen; the user then repeats the screens of typing '1', then '2', then '3':
+the 'Thank You' screen stays up for a couple of seconds, then returns to the opening screen; the user then repeats the screens of typing '1', then '2', then '3' - notice the indication that John Smith already signed in, therefore this time will be a sign-out:
 
 ![](https://github.com/ncssar/sign-in/blob/master/ui_05%20(Custom).png)
 
