@@ -1,4 +1,4 @@
-Ideas for UI sign-in and sign-out sequence:
+Ideas for UI sign-in and sign-out sequence, for sign-in and quick sign-out of John Smith, SAR# 123:
 
 opening / steady-state screen, waiting for input:
 
