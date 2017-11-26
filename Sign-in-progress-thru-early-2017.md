@@ -28,6 +28,6 @@ _**    WARNING: offline editing is essential if we are to use this at searches o
 1. need a better way to incorporate and sync frequent roster changes (both for hours database and for sign-in tool)
 2. need a better user interface for the sign-in tool that does not require a proctor - should be usable by any SAR volunteer
 3. need to find a permanent offline solution (Excel app offline capability roadmap is unclear and is out of our hands)
-3. need a better way to update and sync/share the master hours database
+4. need a better way to update and sync/share the master hours database
 
 _Note: consider forward-compatibility with the T-card project when moving forward with this project!_
